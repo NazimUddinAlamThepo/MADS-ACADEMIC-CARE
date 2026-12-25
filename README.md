@@ -444,6 +444,8 @@ HSC lecture sheets, solve sheets, exam papers and class notes — MAD's Academy.
   - [Chapter 06 - Trigonometric Ratio.pdf](06%20Board%20Questions%20%28Higher%20Math%202021-2025%29/Chapter%20Wise%202021-2025/Chapter%2006%20-%20Trigonometric%20Ratio.pdf)
   - [Chapter 07 - Associated & Compound Angles.docx](06%20Board%20Questions%20%28Higher%20Math%202021-2025%29/Chapter%20Wise%202021-2025/Chapter%2007%20-%20Associated%20%26%20Compound%20Angles.docx)
   - [Chapter 07 - Associated & Compound Angles.pdf](06%20Board%20Questions%20%28Higher%20Math%202021-2025%29/Chapter%20Wise%202021-2025/Chapter%2007%20-%20Associated%20%26%20Compound%20Angles.pdf)
+  - [Chapter 09 - Differentiation (Limit & First Principle) - Solution Sheet.docx](06%20Board%20Questions%20%28Higher%20Math%202021-2025%29/Chapter%20Wise%202021-2025/Chapter%2009%20-%20Differentiation%20%28Limit%20%26%20First%20Principle%29%20-%20Solution%20Sheet.docx)
+  - [Chapter 09 - Differentiation (Limit & First Principle) - Solution Sheet.pdf](06%20Board%20Questions%20%28Higher%20Math%202021-2025%29/Chapter%20Wise%202021-2025/Chapter%2009%20-%20Differentiation%20%28Limit%20%26%20First%20Principle%29%20-%20Solution%20Sheet.pdf)
   - [Chapter 09 - Differentiation.docx](06%20Board%20Questions%20%28Higher%20Math%202021-2025%29/Chapter%20Wise%202021-2025/Chapter%2009%20-%20Differentiation.docx)
   - [Chapter 09 - Differentiation.pdf](06%20Board%20Questions%20%28Higher%20Math%202021-2025%29/Chapter%20Wise%202021-2025/Chapter%2009%20-%20Differentiation.pdf)
   - [Chapter 10 - Integration.docx](06%20Board%20Questions%20%28Higher%20Math%202021-2025%29/Chapter%20Wise%202021-2025/Chapter%2010%20-%20Integration.docx)
