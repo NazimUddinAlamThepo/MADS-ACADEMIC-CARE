@@ -1,13 +1,20 @@
-# Office lock/temp files
+# Office lock / temp files
 ~$*
 *.tmp
 desktop.ini
 Thumbs.db
+
 # VS Code extension runtime
 .github/modernize/
-# Files over GitHub 100 MB limit
-Board Question math 21-25/board 21-25 math .pdf
-Math 1st paper Chapter 3/Source PDFs/ইঞ্জিনিয়ারিং প্রশ্নব্যাংক উচ্চতর গণিত ২০২৬-২৭-\[students.bd\].pdf
-ইঞ্জিনিয়ারিং প্রশ্নব্যাংক উচ্চতর গণিত ২০২৬-২৭-\[students.bd\].pdf
-ইঞ্জিনিয়ারিং প্রশ্নব্যাংক পদার্থবিজ্ঞান ২০২৬-২৭-\[students.bd\].pdf
-ইঞ্জিনিয়ারিং প্রশ্নব্যাংক রসায়ন ২০২৬-২৭-\[students.bd\].pdf
+
+# Personal / private documents (kept only on local PC)
+_Private (not uploaded)/
+
+# Student data: marks, result sheets, attendance, seat plan
+01 Higher Math 1st Paper/Ch01 Matrix & Determinant/Exam/Result/
+01 Higher Math 1st Paper/Ch01 Matrix & Determinant/Exam/Exam - 02 Seat Plan.*
+
+# Files over GitHub's 100 MB limit (kept only on local PC)
+06 Board Questions (Higher Math 2021-2025)/board 21-25 math .pdf
+08 Reference Books/*.pdf
+01 Higher Math 1st Paper/Ch03 Straight Line/Source PDFs/ইঞ্জিনিয়ারিং প্রশ্নব্যাংক*.pdf
