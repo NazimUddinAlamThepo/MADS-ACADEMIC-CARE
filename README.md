@@ -114,8 +114,11 @@ HSC lecture sheets, solve sheets, exam papers and class notes — MAD's Academy.
 - [Trigonometry Chapter 6 - Lecture Sheet (T-01 to T-08).pdf](01%20Higher%20Math%201st%20Paper/Ch06-07%20Trigonometry/Trigonometry%20Chapter%206%20-%20Lecture%20Sheet%20%28T-01%20to%20T-08%29.pdf)
 - [Trigonometry Chapter 7 (Final).docx](01%20Higher%20Math%201st%20Paper/Ch06-07%20Trigonometry/Trigonometry%20Chapter%207%20%28Final%29.docx)
 - [Trigonometry Chapter 7 (Final).pdf](01%20Higher%20Math%201st%20Paper/Ch06-07%20Trigonometry/Trigonometry%20Chapter%207%20%28Final%29.pdf)
+- [Trigonometry Chapter 7 - Board Questions (Type Wise).docx](01%20Higher%20Math%201st%20Paper/Ch06-07%20Trigonometry/Trigonometry%20Chapter%207%20-%20Board%20Questions%20%28Type%20Wise%29.docx)
+- [Trigonometry Chapter 7 - Board Questions (Type Wise).pdf](01%20Higher%20Math%201st%20Paper/Ch06-07%20Trigonometry/Trigonometry%20Chapter%207%20-%20Board%20Questions%20%28Type%20Wise%29.pdf)
 - [Trigonometry Chapter 7 - Lecture Sheet (T-01 to T-03).docx](01%20Higher%20Math%201st%20Paper/Ch06-07%20Trigonometry/Trigonometry%20Chapter%207%20-%20Lecture%20Sheet%20%28T-01%20to%20T-03%29.docx)
 - [Trigonometry Chapter 7 - Lecture Sheet (T-01 to T-03).pdf](01%20Higher%20Math%201st%20Paper/Ch06-07%20Trigonometry/Trigonometry%20Chapter%207%20-%20Lecture%20Sheet%20%28T-01%20to%20T-03%29.pdf)
+- [chapter 7 board.pdf](01%20Higher%20Math%201st%20Paper/Ch06-07%20Trigonometry/chapter%207%20board.pdf)
 - <details><summary>📁 Backups (27)</summary>
 
   - [Trigonometry Chapter 6 (Final) - backup old.docx](01%20Higher%20Math%201st%20Paper/Ch06-07%20Trigonometry/Backups/Trigonometry%20Chapter%206%20%28Final%29%20-%20backup%20old.docx)
