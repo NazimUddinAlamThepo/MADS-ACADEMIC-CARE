@@ -15,6 +15,7 @@ HSC lecture sheets, solve sheets, exam papers and class notes — MAD's Academy.
 5. [পদার্থবিজ্ঞান ১ম পত্র — Physics 1st Paper](#s05)
 6. [বোর্ড প্রশ্ন (উচ্চতর গণিত ২০২১–২০২৫) — Board Questions (Higher Math 2021-2025)](#s06)
 7. [CT ও পরীক্ষার সাজেশন — CT & Exam Suggestions](#s07)
+8. [ইংরেজি ২য় পত্র — English 2nd Paper](#s09)
 
 <a id="s01"></a>
 
@@ -469,3 +470,10 @@ HSC lecture sheets, solve sheets, exam papers and class notes — MAD's Academy.
   - [Cantonment Public CT 2026 - Chapter wise (Final).pdf](07%20CT%20%26%20Exam%20Suggestions/Cantonment%20Public%20CT/Cantonment%20Public%20CT%202026%20-%20Chapter%20wise%20%28Final%29.pdf)
   - [Cantonment Public CT 2026 - Question Paper (All Sets) (Final).docx](07%20CT%20%26%20Exam%20Suggestions/Cantonment%20Public%20CT/Cantonment%20Public%20CT%202026%20-%20Question%20Paper%20%28All%20Sets%29%20%28Final%29.docx)
 
+<a id="s09"></a>
+
+## ইংরেজি ২য় পত্র
+**[09 English 2nd Paper](09%20English%202nd%20Paper)**
+
+- [Changing Sentences - Lecture Sheet.docx](09%20English%202nd%20Paper/Changing%20Sentences%20-%20Lecture%20Sheet.docx)
+- [Changing Sentences - Lecture Sheet.pdf](09%20English%202nd%20Paper/Changing%20Sentences%20-%20Lecture%20Sheet.pdf)
