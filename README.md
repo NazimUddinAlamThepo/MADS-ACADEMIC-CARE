@@ -202,6 +202,11 @@ HSC lecture sheets, solve sheets, exam papers and class notes — MAD's Academy.
 
   </details>
 
+### [Ch05 Binomial Expansion](02%20Higher%20Math%202nd%20Paper/Ch05%20Binomial%20Expansion)
+
+- [Math 2nd Paper Chapter 5 (Lecture Sheet).docx](02%20Higher%20Math%202nd%20Paper/Ch05%20Binomial%20Expansion/Math%202nd%20Paper%20Chapter%205%20%28Lecture%20Sheet%29.docx)
+- [Math 2nd Paper Chapter 5 (Lecture Sheet).pdf](02%20Higher%20Math%202nd%20Paper/Ch05%20Binomial%20Expansion/Math%202nd%20Paper%20Chapter%205%20%28Lecture%20Sheet%29.pdf)
+
 ### [Ch06 Conics](02%20Higher%20Math%202nd%20Paper/Ch06%20Conics)
 
 - [Conics - Lecture Sheet (T-01 to T-04).docx](02%20Higher%20Math%202nd%20Paper/Ch06%20Conics/Conics%20-%20Lecture%20Sheet%20%28T-01%20to%20T-04%29.docx)
