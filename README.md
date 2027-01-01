@@ -239,6 +239,10 @@ HSC lecture sheets, solve sheets, exam papers and class notes — MAD's Academy.
 
 ### [Ch06 Conics](02%20Higher%20Math%202nd%20Paper/Ch06%20Conics)
 
+- [Conics - Board Questions (Type Wise) - Questions Only.docx](02%20Higher%20Math%202nd%20Paper/Ch06%20Conics/Conics%20-%20Board%20Questions%20%28Type%20Wise%29%20-%20Questions%20Only.docx)
+- [Conics - Board Questions (Type Wise) - Questions Only.pdf](02%20Higher%20Math%202nd%20Paper/Ch06%20Conics/Conics%20-%20Board%20Questions%20%28Type%20Wise%29%20-%20Questions%20Only.pdf)
+- [Conics - Board Questions (Type Wise) - With Solution.docx](02%20Higher%20Math%202nd%20Paper/Ch06%20Conics/Conics%20-%20Board%20Questions%20%28Type%20Wise%29%20-%20With%20Solution.docx)
+- [Conics - Board Questions (Type Wise) - With Solution.pdf](02%20Higher%20Math%202nd%20Paper/Ch06%20Conics/Conics%20-%20Board%20Questions%20%28Type%20Wise%29%20-%20With%20Solution.pdf)
 - [Conics - Lecture Sheet (T-01 to T-04).docx](02%20Higher%20Math%202nd%20Paper/Ch06%20Conics/Conics%20-%20Lecture%20Sheet%20%28T-01%20to%20T-04%29.docx)
 - [Conics - Lecture Sheet (T-01 to T-04).pdf](02%20Higher%20Math%202nd%20Paper/Ch06%20Conics/Conics%20-%20Lecture%20Sheet%20%28T-01%20to%20T-04%29.pdf)
 - <details><summary>📁 Source PDFs (3)</summary>
@@ -503,3 +507,7 @@ HSC lecture sheets, solve sheets, exam papers and class notes — MAD's Academy.
   - [Cantonment Public CT 2026 - Chapter wise (Final).docx](07%20CT%20%26%20Exam%20Suggestions/Cantonment%20Public%20CT/Cantonment%20Public%20CT%202026%20-%20Chapter%20wise%20%28Final%29.docx)
   - [Cantonment Public CT 2026 - Chapter wise (Final).pdf](07%20CT%20%26%20Exam%20Suggestions/Cantonment%20Public%20CT/Cantonment%20Public%20CT%202026%20-%20Chapter%20wise%20%28Final%29.pdf)
   - [Cantonment Public CT 2026 - Question Paper (All Sets) (Final).docx](07%20CT%20%26%20Exam%20Suggestions/Cantonment%20Public%20CT/Cantonment%20Public%20CT%202026%20-%20Question%20Paper%20%28All%20Sets%29%20%28Final%29.docx)
+
+---
+
+**[কাজের প্রসঙ্গ ও বিল্ড স্ক্রিপ্ট — Context](_Context/CONTEXT.md)**
